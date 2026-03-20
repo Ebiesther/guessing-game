@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    background: linear-gradient(#6931d1, #6496e8, #b899d8);
+    text-align: center;
+}
+
+.game {
+    width: 300px;
+    margin: 100px auto;
+    padding: 70px;
+    background-color: #914bdc;
+    border-radius: 10px;
+}
+
+input {
+    padding: 18px;
+    margin: 10px;
+    margin-left: -24px;
+    border-radius: 15px;
+    border: none;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+
+}
+
+message{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#message{
+    color: white
+}
+
+#attempts{
+    color: white;
+}
+#guessBtn{
+    border-radius: 10px;
+    border: none;
+    color: black;
+    background-color: #FFD700;
+}
+#restartBtn{
+    border-radius: 10px;
+    border: none;
+    color: #000000;
+    background-color: #3EECAC;
+}
+
+@media screen and (max-width: 320px) {
+    .game {
+        width: 230px;
+        margin: 100px auto;
+        padding: 40px;
+        background-color: #914bdc;
+        border-radius: 10px;
+    }
+    input {
+        padding: 18px;
+        margin: 10px;
+        margin-left: -3px;
+        border-radius: 15px;
+        border: none;
+        width: 150px;
+        height: 45px;
+    }
+
+    #guessBtn{
+        border-radius: 10px;
+        border: none;
+        color: black;
+        background-color: #FFD700;
+        width: 60px;
+        text-align: center;
+    }
+    #restartBtn{
+        border-radius: 10px;
+        border: none;
+        color: #000000;
+        background-color: #3EECAC;
+        width: 60px;
+        text-align: center;
+    }
+}
+
+
+
+@media screen and (max-width: 375px) {
+    .game {
+        width: 230px;
+        margin: 100px auto;
+        padding: 40px;
+        background-color: #914bdc;
+        border-radius: 10px;
+    }
+    input {
+        padding: 18px;
+        margin: 10px;
+        margin-left: -3px;
+        border-radius: 15px;
+        border: none;
+        width: 150px;
+        height: 45px;
+    }
+
+    #guessBtn{
+        border-radius: 10px;
+        border: none;
+        color: black;
+        background-color: #FFD700;
+        width: 60px;
+        text-align: center;
+    }
+    #restartBtn{
+        border-radius: 10px;
+        border: none;
+        color: #000000;
+        background-color: #3EECAC;
+        width: 60px;
+        text-align: center;
+    }
+}
